@@ -1,0 +1,210 @@
+/* FilterableContentList.module.css */
+
+.section {
+    width: 100%;
+    margin: 0;
+  }
+  
+  .container {
+    width: 100%;
+    padding: 0 2rem;
+  }
+  
+  /* Filter Header */
+  .filterHeader {
+    border-top: 1px dashed var(--sc12);
+    border-bottom: 1px dashed var(--sc12);
+    padding: 0.6rem 0;
+    margin-bottom: 2rem;
+  }
+  
+  .filterTabs {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+  }
+  
+  .filterTab {
+    background: none;
+    border: none;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 400;
+    font-family: 'Geist Mono', monospace;
+    text-transform: uppercase;
+    color: var(--foreground);
+    cursor: pointer;
+    padding: 0.5rem 0;
+    position: relative;
+    transition: opacity 0.2s ease;
+  }
+  
+  .filterTab:hover {
+    opacity: 0.7;
+  }
+  
+  .filterTab.active {
+    opacity: 1;
+  }
+  
+  .filterTab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: var(--foreground);
+  }
+  
+  /* Content List */
+  .contentList {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    transition: all 0.2s ease;
+  }
+
+  .contentItem {
+    display: grid;
+    grid-template-columns: 1fr 6fr;
+    padding: 1rem 0;
+    border-bottom: 1px dashed var(--sc12);
+    transition: all 0.2s ease;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    align-items: center;
+  
+  }
+  
+  .contentItem:hover {
+   background-color: var(--sc03);
+  }
+  
+  .elementIndicator {
+    width: 12px;
+    height: 8px;
+    background-color: var(--foreground);
+  }
+  
+  .contentInfo {
+    display: grid;
+    grid-template-columns: 1fr 3.5fr;
+  }
+  .imageContainer {
+    width: 64px;
+    height: 64px;
+    border-radius: 4px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--foreground);
+  }
+  
+  .contentImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+  
+  
+  .contentType {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-family: 'Geist Mono', monospace;
+    letter-spacing: 0.05em;
+    color: var(--foreground);
+    opacity: 0.7;
+  }
+  
+  .contentTitle {
+    font-size: 1.2rem;
+    font-weight: 550;
+    color: var(--foreground);
+    line-height: 1.4;
+  }
+  
+  /* Type-specific styling classes */
+  .noteItem {
+    display: block;
+  }
+  
+  .projectItem {
+    display: block;
+  }
+  
+  .researchItem {
+display: block;
+  }
+  
+  /* Empty State */
+  .emptyState {
+    text-align: center;
+    padding: 3rem 0;
+    color: var(--foreground);
+    opacity: 0.6;
+  }
+  
+  .emptyState p {
+    font-size: 1rem;
+    margin: 0;
+  }
+
+  /* /////////////////////////////////////////////////////////////////////////// */
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+
+    .container{
+        margin: 0 auto;
+       width: 96vw;
+    }
+    .contentItem {
+      /* grid-template-columns: 1fr 4fr;*/
+   display: flex;
+   align-items: flex-start;
+    }
+    
+    .contentInfo {
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .filterTabs {
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+    
+    .filterTab {
+      font-size: 0.9rem;
+    }
+    .elementIndicator {
+        transform: translateY(7px);
+        min-width: 10px;
+        height: 8px;
+    }
+    .imageContainer{
+        width: 55px;
+        min-width: 55px;
+        height: 50px;
+        transform: translateY(4px);
+    }
+    .contentInfo{
+        padding-left: 5vw;
+    }
+    .contentType{
+        padding-bottom: 5px;
+    }
+    .contentTitle{
+        font-size: 17px;
+    }
+    .contentItem:hover{
+        background-color: transparent;
+    }
+    .container {
+      padding: 0 0.75rem;
+    }
+  }

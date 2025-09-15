@@ -1,0 +1,220 @@
+import React, { useState, useEffect, useRef } from "react";
+import styles from "../styles/About.module.css";
+import Image from "next/image";
+import Link from "next/link";
+import medium from "../icons/medium.svg";
+import linkedin from "../icons/linkedin.svg";
+import github from "../icons/github.svg";
+import hf from "../icons/hfb.svg";
+import logo from "../icons/logo.svg";
+import arrowup from "../icons/arrowup.svg";
+import arrow from "../icons/arrow.svg";
+import exa from "../icons/exa.svg";
+import doc from "../icons/doc.svg";
+
+function About() {
+  const [isActive, setActive] = useState(false);
+  const toggleClass = () => {
+    setActive(!isActive);
+  };
+  return (
+    <div>
+      <main className={styles.main}>
+        <section className={`${styles.section} ${styles.herosec}`}>
+          <div className={styles.introblock}>
+            <div className={styles.introcard}>
+              <div className={styles.grid2x}>
+                <div className={styles.profileblock}>
+                  <div className={styles.pagetitle}>&#47; About</div>
+                  <div className={styles.procon}>
+                    <div className={styles.profileimage}></div>
+                  </div>
+                </div>
+                <div>
+                  <div className={styles.biocon}>
+                    <div className={styles.biogrid}>
+                      <div className={styles.key}> Name </div>
+                      <div className={styles.value}>Ganesh Hemanth</div>
+                    </div>
+                    <div className={styles.biogrid}>
+                      <div className={styles.key}>Title</div>
+                      <div className={styles.value}>
+                        AI Researcher, Data Scientist
+                      </div>
+                    </div>
+                    <div className={styles.biogrid}>
+                      <div className={styles.key}> Currently</div>
+                      <div className={styles.value}>
+                        Wichita State University, KS
+                      </div>
+                    </div>
+                  </div>
+                  <div className={styles.resumeblock}>
+                    <div className={styles.resumecon}>
+                      <Image
+                        src={doc}
+                        width="20"
+                        height="20"
+                        alt="G"
+                        className={styles.doc}
+                      />
+                      <div className={styles.resume}>Download Resume</div>
+                      <div className={styles.resarrow}>
+                        <Image
+                          src={exa}
+                          width="10"
+                          height="10"
+                          alt="G"
+                          className={styles.exarrow}
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div className={styles.socialdeck}>
+                    <a
+                      href="https://www.linkedin.com/in/ganesh-mamidipalli-951a95102/  "
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <div className={styles.socialbtn}>Linkedin</div>
+                    </a>
+                    <a
+                      href="https://medium.com/@mganeshhemanth"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <div className={styles.socialbtn}>Medium</div>
+                    </a>
+
+                    <a
+                      href="https://github.com/ganeshmamidipalli "
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <div className={styles.socialbtn}>Github</div>
+                    </a>
+                    <a
+                      href="https://huggingface.co/ganeshmamidipalli "
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <div className={styles.socialbtn}>HuggingFace</div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className={styles.grid2x}>
+            <div></div>
+
+            <div className={styles.bioflex}>
+              <div>
+                <Image
+                  src={arrow}
+                  width="12"
+                  height="12"
+                  alt="G"
+                  className={styles.ind}
+                />
+              </div>
+
+              <div className={styles.bio}>
+                Hi, I&apos;m Ganesh Mamidipalli, a Data Scientist and AI
+                Researcher with a passion for building intelligent solutions
+                that drive real-world impact. With 5+ years of experience,
+                I&apos;ve developed AI systems that decode medical images in
+                seconds, delivering speed and precision to healthcare
+                innovation. <br /> <br /> Currently pursuing my Master&apos;s in
+                Business Intelligence at Wichita State University, I&apos;m
+                focused on bridging the gap between cutting-edge AI and
+                strategic decision-making. My expertise includes computer
+                vision, real-time image processing, and large language models
+                (LLMs) creating smarter systems to tackle meaningful challenges.
+                <br /> <br />
+                If you&apos;re as thrilled about AI as I am (or at least as
+                thrilled as a neural network finding its optimal weights),
+                explore my portfolio. Let&apos;s innovate and build something
+                extraordinary together!
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <div className={styles.skillcon}>
+            <div className={styles.skillarea}>
+              <div className={styles.skillborder}>
+                <div className={styles.grid2x}>
+                  <div className={styles.skillboard}>
+                    <div className={styles.stitle}>
+                      &#47; Skills &amp; Expertise
+                    </div>
+                  </div>
+
+                  <div className={styles.skillgrid}>
+                    <div className={styles.skillblock}>
+                      <div className={styles.skilltype}>
+                        Programming &amp; Tools
+                      </div>
+                      <div className={styles.skill}>
+                        <div>Python</div>
+                        <div>SQL</div>
+                        <div>Tableau</div>
+                        <div>Power BI</div>
+                        <div>AWS</div>
+                        <div>TensorFlow</div>
+                      </div>
+                    </div>
+                    <div className={styles.skillblock}>
+                      <div className={styles.skilltype}>
+                        AI &amp; ML Expertise
+                      </div>
+                      <div className={styles.skill}>
+                        <div>Machine Learning</div>
+                        <div>Deep Learning</div>
+                        <div>Computer Vision</div>
+                        <div>LLMs</div>
+                        <div>NLP</div>
+                      </div>
+                    </div>
+                    <div className={styles.skillblock}>
+                      <div className={styles.skilltype}>Data Analytics</div>
+                      <div className={styles.skill}>
+                        <div>Predictive Modeling</div>
+                        <div>Real-Time Data</div>
+                        <div>Processing</div>
+                        <div>Statistical Analysis</div>
+                      </div>
+                    </div>
+                    <div className={styles.skillblock}>
+                      <div className={styles.skilltype}>
+                        Business Intelligence
+                      </div>
+                      <div className={styles.skill}>
+                        <div>Dashboarding</div>
+                        <div>Data Visualization</div>
+                        <div>Strategic Insights</div>
+                      </div>
+                    </div>
+                    <div className={styles.skillblock}>
+                      <div className={styles.skilltype}>Domain Knowledge</div>
+                      <div className={styles.skill}>
+                        <div>Healthcare AI</div>
+                        <div>Agriculture Analytics</div>
+                        <div>E-commerce</div>
+                        <div>Finance Analytics</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  );
+}
+
+export default About;

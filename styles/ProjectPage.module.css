@@ -1,0 +1,502 @@
+/* ProjectPage.module.css */
+
+.container {
+  margin: 0 auto;
+  min-height: 100vh;
+  padding: 0;
+  animation: fadein 0.5s cubic-bezier(0.4, 0.5, 0.4, 1.025);
+}
+
+@keyframes fadein {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.main {
+  padding: 0;
+}
+
+.page {
+  padding: 0 2rem;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+}
+
+.loadingSpinner {
+  font-size: 18px;
+  color: #666;
+}
+
+.notFound {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.notFound h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.notFound p {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.backButton {
+    font-size: 14px;
+    font-family: 'Geist Mono', monospace;
+    background-color: transparent;
+    border: none;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-bottom: 0.75rem;
+  }
+
+.header {
+  border-radius: 0px;
+  padding: 8px;
+
+  background-color: var(--sc03);
+}
+.headerblock {
+  padding-top: 70px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: var(--sc01);
+  border-radius: 4px;
+  border: 1px dashed var(--sc12);
+}
+
+.heroImage {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  padding: 1rem;
+}
+
+.heroImageElement {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  display: inline-block;
+  border-radius: 4px;
+}
+
+.articleMeta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  font-family: "Geist Mono", monospace;
+  text-transform: uppercase;
+  font-size: 13px;
+  position: relative;
+  width: max-content;
+
+
+}
+.dot{
+    width: 4px;
+    height: 4px;
+    background-color: var(--foreground);
+
+}
+.publishDate,
+.readTime {
+  font-weight: 400;
+  font-family: "Geist Mono", monospace;
+}
+
+.publishDate {
+  position: relative;
+}
+
+/* .articleMeta::after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: -8px;
+    width: 4px;
+    height: calc(100%);
+    border: 1px solid var(--foreground);
+    border-right: none;
+    opacity: 1;
+    border-top-left-radius: 2px;
+    border-bottom-left-radius: 2px;
+    transition: all 0.15s cubic-bezier(0.4, 0.5, 0.4, 1.2);
+    animation: flicker 0.6s 2;
+    opacity: 0.4;
+  }
+  
+  .articleMeta::before {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    right: -8px;
+    width: 4px;
+    height: calc(100%);
+    border: 1px solid var(--foreground);
+    border-left: none;
+    opacity: 1;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    transition: all 0.15s cubic-bezier(0.4, 0.5, 0.4, 1.2);
+    animation: flicker 0.45s 2;
+    opacity: 0.4;
+  } */
+
+.headerContent {
+  /* border-left: 1px dashed var(--sc12); */
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 2.6rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.description {
+  font-size: 1.3rem;
+  opacity: 0.6;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.tagsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-top: 1px dashed var(--sc12);
+  padding-top: 1rem;
+}
+
+.tag {
+  background-color: var(--sc05);
+  /* border: 1px solid var(--sc08); */
+  color: var(--darkpurple);
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 400;
+  font-size: 14px;
+  font-family: "Geist Mono", monospace;
+  text-transform: uppercase;
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.richTextContent {
+  font-size: 1.1rem;
+  line-height: 1.55;
+  color: var(--foreground);
+}
+
+/* Rich text styling */
+.heading1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--foreground);
+  margin: 40px 0 20px 0;
+  line-height: 1.2;
+}
+
+.heading2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 35px 0 18px 0;
+  line-height: 1.3;
+}
+
+.heading3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 30px 0 15px 0;
+  line-height: 1.4;
+}
+
+.heading4 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 25px 0 12px 0;
+  line-height: 1.4;
+ 
+}
+
+.heading5 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 10px 0 10px 0;
+  line-height: 1.4;
+
+}
+
+.heading6 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 15px 0 8px 0;
+  line-height: 1.4;
+
+}
+
+.paragraph {
+  margin-bottom: 20px;
+  line-height: 1.45;
+}
+
+.unorderedList,
+.orderedList {
+  padding-left: 30px;
+
+}
+
+
+.listItem {
+  margin-bottom: 0px;
+  line-height: 1.2;
+ 
+}
+
+.blockquote {
+    border-left: 3px solid var(--fx);
+  background: var(--sdx);
+  padding: 20px 1rem;
+  padding-bottom: 8px;
+  margin: 30px 0;
+  font-style: italic;
+  color: var(--fx);
+  font-size: 1.2rem;
+  border-radius: 0px;
+  position: relative;
+}
+
+
+
+.horizontalRule {
+  border: none;
+  height: 2px;
+  border-bottom: 1px dashed var(--sc12);
+  margin: 40px 0;
+}
+
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 30px 0;
+  font-size: 1rem;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.table td {
+  padding-bottom: 0;
+  border-radius: 4px;
+}
+
+.tableCell,
+.tableHeaderCell {
+  padding: 12px 15px;
+  padding-bottom: 0;
+  text-align: left;
+  border: 1px solid var(--sc06);
+  background: var(--sd25);
+  font-size: 15px;
+}
+.tableRow {
+  border-radius: 4px !important;
+}
+.table tr:first-child td {
+  font-family: "Geist Mono", monospace;
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 550;
+  background: var(--sc02);
+  color: var(--fx);
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  padding-bottom: 0;
+}
+
+.table tr:last-child td:first-child {
+  border-bottom-left-radius: 4px;
+}
+
+.table tr:last-child td:last-child {
+  border-bottom-right-radius: 4px;
+}
+
+.embeddedAsset {
+  margin: 40px 0;
+  text-align: center;
+}
+
+.embeddedImage {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.link {
+  color: var(--darkpurple);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.link:hover {
+  border-bottom-color: var(--darkpurple);
+}
+
+.assetLink {
+  color: var(--darkpurple);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.assetLink:hover {
+  text-decoration: underline;
+}
+
+/* Text formatting */
+.bold {
+  font-weight: 600;
+}
+
+.italic {
+  font-style: italic;
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.code {
+  background: var(--sdx);
+  padding: 2px 6px;
+  padding-bottom: 3px;
+  border-radius: 4px;
+  font-family: "Geist Mono", monospace;
+  font-size: 0.9em;
+  color: #ec1480;
+}
+
+.superscript {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.subscript {
+  vertical-align: sub;
+  font-size: 0.8em;
+}
+
+.strikethrough {
+  text-decoration: line-through;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////// */
+/* Responsive design */
+@media (max-width: 768px) {
+  .container {
+    padding: 0;
+  }
+
+  .main {
+    padding: 0px 0;
+    padding-bottom: 1rem;
+  }
+
+  .page {
+    padding: 0 4.5%;
+  }
+
+  .headerblock {
+    grid-template-columns: 1fr;
+    padding-top: 48px;
+  }
+
+  .heroImage {
+    padding: 12px;
+    padding-top: 0;
+  }
+
+  .heroImageElement {
+    border-radius: 4px;
+  }
+
+  .title {
+    font-size: 1.75rem;
+    margin-top: 0;
+    padding-top: 0;
+    margin-bottom: 1rem;
+  }
+
+  .headerContent {
+    padding: 10px;
+    padding-top: 0;
+    padding-bottom: 1rem;
+    border-left: none;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+
+  .heading1 {
+    font-size: 1.7rem;
+  }
+
+  .heading2 {
+    font-size: 1.5rem;
+  }
+
+  .heading3 {
+    font-size: 1.3rem;
+  }
+
+  .heroImage {
+    max-height: 300px;
+  }
+
+  .richTextContent {
+    font-size: 1rem;
+  }
+  .tableArea{
+    width: 91vw;
+    overflow-x: scroll;
+}
+
+  .tableCell,
+  .tableHeaderCell {
+    padding: 8px 10px;
+    
+    font-size: 0.9rem;
+  }
+}

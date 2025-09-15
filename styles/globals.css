@@ -1,0 +1,169 @@
+:root {
+  /* Knowmadics Theme Tokens - Gemini Style */
+  --km-bg: #FFFFFF;
+  --km-surface: #F9FAFB;
+  --km-ink: #1F2937;
+  --km-ink-muted: #4B5563;
+  --km-primary: #003366;
+  --km-primary-hover: #336699;
+  --km-accent: #0066CC;
+  --km-success: #22C55E;
+  --km-warning: #F59E0B;
+  --km-danger: #DC2626;
+  --km-border: #E5E7EB;
+  --km-code-bg: #F3F4F6;
+  --km-hover: rgba(0,102,204,0.08);
+  --km-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --km-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+
+  --background: rgb(243, 243, 243);
+  --foreground: black;
+  --fx: rgb(24, 24, 24);
+  --f6:rgba(0, 0, 0, 0.6);
+  --bgx: #855353;
+  --bg: rgb(243, 243, 243);
+  --hover: rgb(20, 20, 20);
+  --link: var(--blue);
+  --purple: #a647ff;
+  --darkpurple: #8011ff;
+  --green: rgb(1, 165, 1);
+  --hoverblue: #98e4ff;
+  --sc01: rgba(0, 0, 0, 0.01);
+  --sc02: rgba(0, 0, 0, 0.02);
+  --sc03: rgba(0, 0, 0, 0.03);
+  --sc05: rgba(0, 0, 0, 0.05);
+  --sc06: rgba(0, 0, 0, 0.06);
+  --sc07: rgba(0, 0, 0, 0.07);
+  --sc08: rgba(0, 0, 0, 0.08);
+  --sc09: rgba(0, 0, 0, 0.09);
+  --sc10: rgba(0, 0, 0, 0.1);
+  --sc12: rgba(0, 0, 0, 0.12);
+  --sc20: rgba(0, 0, 0, 0.2);
+  --sd15: rgb(255, 255, 255, 0.15);
+  --sd25: rgb(255, 255, 255, 0.25);
+  --sd20: rgb(255, 255, 255, 0.25);
+  --sdx: rgb(255, 255, 255, 0.5);
+  --i60: rgba(0, 0, 0, 0.6);
+  --i75: rgba(0, 0, 0, 0.75);
+  --i10: rgba(0, 0, 0, 0.1);
+  --bgf: rgb(236, 236, 236);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Knowmadics Theme Tokens - Dark Mode */
+    --km-bg: #0B1220;
+    --km-surface: #0F172A;
+    --km-ink: #E5E7EB;
+    --km-ink-muted: #94A3B8;
+    --km-primary: #7FB2FF;
+    --km-primary-hover: #A8C8FF;
+    --km-accent: #93C5FD;
+    --km-success: #4ADE80;
+    --km-warning: #FBBF24;
+    --km-danger: #F87171;
+    --km-border: #1F2937;
+    --km-code-bg: #0B1325;
+    --km-hover: rgba(147,197,253,0.12);
+    --km-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    --km-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+
+    --background: #1b1b1b;
+    --bgf: rgb(36, 36, 36);
+    --foreground: #eeeeee;
+    --f6:rgba(241, 241, 241, 0.6);
+    --fx: #e9e9e9;
+    --bgx: #ffffff;
+    --purple: #bf7bff;
+    --darkpurple: #8923ff;
+    --hoverblue: #0eaae2;
+    --green: rgb(9, 192, 9);
+    --sc01: rgba(255, 255, 255, 0.01);
+    --sc02: rgba(255, 255, 255, 0.02);
+    --sc03: rgba(255, 255, 255, 0.03);
+    --sc05: rgba(255, 255, 255, 0.05);
+    --sc06: rgba(255, 255, 255, 0.06);
+    --sc07: rgba(255, 255, 255, 0.07);
+    --sc08: rgba(255, 255, 255, 0.08);
+    --sc09: rgba(255, 255, 255, 0.09);
+    --sc10: rgba(255, 255, 255, 0.1);
+    --sc12: rgba(255, 255, 255, 0.12);
+    --sc20: rgba(255, 255, 255, 0.2);
+    --sd15: rgba(54, 54, 54, 0.15);
+    --sd25: rgba(54, 54, 54, 0.25);
+    --sdx: rgba(54, 54, 54, 0.5);
+    --sd20: rgba(54, 54, 54, 0.2);
+    --i60: rgba(255, 255, 255, 0.6);
+    --i75: rgba(235, 235, 235, 0.75);
+    --i10: rgba(235, 235, 235, 0.1);
+  }
+}
+
+html,
+body {
+  height: 100%;
+  background: var(--km-bg);
+  color: var(--km-ink);
+  font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-touch-callout: none; /* iOS Safari */
+  font-family: "Geist", sans-serif;
+  color: var(--foreground);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@font-face {
+  font-family: "Geo";
+  src: url("../fonts/geo/Aspekta-300.ttf");
+  font-weight: 300;
+}
+@font-face {
+  font-family: "Geo";
+  src: url("../fonts/geo/Aspekta-350.ttf");
+  font-weight: 350;
+}
+
+@font-face {
+  font-family: "Geo";
+  src: url("../fonts/geo/Aspekta-400.ttf");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Geo";
+  src: url("../fonts/geo/Aspekta-450.ttf");
+  font-weight: 450;
+}
+
+@font-face {
+  font-family: "Geo";
+  src: url("../fonts/geo/Aspekta-500.ttf");
+  font-weight: 500;
+}
+@font-face {
+  font-family: "Geo";
+  src: url("../fonts/geo/Aspekta-550.ttf");
+  font-weight: 550;
+}
+
+@font-face {
+  font-family: "Geo";
+  src: url("../fonts/geo/Aspekta-600.ttf");
+  font-weight: 600;
+}

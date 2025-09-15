@@ -1,0 +1,46 @@
+/* Step Indicator Styles */
+.stepChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--km-primary);
+  color: white;
+  border-radius: 1rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  box-shadow: var(--km-shadow-sm);
+  margin: 0.5rem 0;
+}
+
+.stepIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.activeIcon {
+  color: white;
+}
+
+.completedIcon {
+  color: white;
+}
+
+.stepLabel {
+  white-space: nowrap;
+}
+
+/* Animation */
+@keyframes stepPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.stepChip {
+  animation: stepPulse 2s infinite;
+}

@@ -1,0 +1,40 @@
+{
+  "name": "kimi-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "setup": "npm install && node scripts/setupProject.js",
+    "start:full": "concurrently \"npm run start:db\" \"npm run start:app\"",
+    "start:db": "docker-compose up -d",
+    "start:app": "npm run dev",
+    "start:all": "node scripts/startAll.js",
+    "start:simple": "npm run setup && npm run start:full",
+    "stop": "docker-compose down",
+    "reset": "npm run stop && npm run start:all",
+    "test": "node scripts/testDynamicForms.js",
+    "test:auth": "node scripts/testAuthAndChat.js",
+    "setup:codespace": "node scripts/setupCodespace.js"
+  },
+  "dependencies": {
+    "next": "15.5.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "pg": "^8.11.3",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^9.0.1",
+    "node-fetch": "^2.7.0",
+    "lucide-react": "^0.263.1",
+    "concurrently": "^8.2.2",
+    "postgres-date": "^1.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "eslint-config-next": "15.5.3"
+  }
+}

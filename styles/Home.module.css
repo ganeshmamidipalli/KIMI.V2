@@ -1,0 +1,580 @@
+.main {
+  animation: fadein 0.5s cubic-bezier(0.4, 0.5, 0.4, 1.025);
+}
+
+@keyframes fadein {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.section {
+  padding: 0rem 2rem;
+  padding-bottom: 3rem;
+}
+.herosec {
+  padding-top: 70px;
+}
+.introblock {
+  background-color: var(--bgf);
+  padding: 8px;
+  border-radius: 4px;
+}
+.introcard {
+  border: 1px dashed var(--sc12);
+  border-radius: 4px;
+}
+.profileblock {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px dashed var(--sc12);
+  position: relative;
+}
+.procon {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0.75rem 0;
+}
+
+.date{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Geist Mono", monospace;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+.profileimage {
+  width: 120px;
+  height: 120px;
+  background-color: var(--sc06);
+  background-image: url("../assets/profile.jpeg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 3px;
+  position: relative;
+}
+.profileimage::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: -5px;
+  width: 10px;
+  height: calc(100% + 8px);
+  border: 1px solid var(--foreground);
+  border-right: none;
+  opacity: 1;
+  border-top-left-radius: 2px;
+  border-bottom-left-radius: 2px;
+  transition: all 0.15s cubic-bezier(0.4, 0.5, 0.4, 1.2);
+  animation: flicker 0.6s 2;
+}
+
+.profileimage::before {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  right: -5px;
+  width: 10px;
+  height: calc(100% + 8px);
+  border: 1px solid var(--foreground);
+  border-left: none;
+  opacity: 1;
+  border-top-right-radius: 2px;
+  border-bottom-right-radius: 2px;
+  transition: all 0.15s cubic-bezier(0.4, 0.5, 0.4, 1.2);
+  animation: flicker 0.45s 2;
+}
+
+.resumeblock{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.resumeblock:hover .resumecon .resarrow{
+  background-color: var(--hoverblue);
+}
+.resumecon{
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+@media (prefers-color-scheme: dark) {
+  .doc, .exarrow{
+    filter: invert(1);
+  }
+  .arrow{
+    filter: invert(0) !important;
+  }
+}
+.resume{
+  font-family: "Geist Mono", monospace;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 450;
+  border-radius: 2px;
+  height: 24px;
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--sc06);
+  /* border: 1px solid rgba(0, 0, 0, 0.1); */
+  margin-left: 5px;
+}
+.resarrow{
+  border-radius: 2px;
+  height: 24px;
+  padding: 0 8px;
+  background-color: var(--sc07);
+}
+.wb{
+  font-size: 17px;
+  color: rgba(0, 0, 0, 0);
+  background-color: var(--sd25);
+  border-bottom: 1px dashed var(--sc10);
+  border-top: 1px dashed var(--sc10);
+  padding: 3px 8px;
+  padding-bottom: 4px;
+  width: 16px;
+}
+.pro {
+  font-size: 17px;
+  color: var(--foreground);
+  background-color: var(--sd25);
+  border-bottom: 1px dashed var(--sc10);
+  border-top: 1px dashed var(--sc10);
+  padding: 3px 16px;
+  padding-bottom: 4px;
+  flex: 1;
+}
+.current{
+  padding: 5px 16px;
+  border-bottom: 1px dashed var(--sc12);
+  font-size: 13px;
+ opacity: 0.6;
+}
+.at{
+  font-family: "Geist Mono", monospace;
+  text-transform: uppercase;
+  font-size: 12px;
+
+}
+
+.bio {
+  font-size: 24px;
+  line-height: 150%;
+  padding-bottom: 2rem;
+  font-weight: 400;
+  /* font-family: 'Literata', serif; */
+}
+.biocon {
+  padding: 1rem;
+  padding-bottom: 2rem;
+  border-left: 1px dashed var(--sc12);
+}
+
+.arrow {
+  display: inline-block;
+  filter: invert(1);
+}
+
+
+.link {
+  /* font-family: "Trispace", sans-serif; */
+  font-size: 13px;
+  position: relative;
+  width: max-content;
+  font-weight: 400;
+  display: flex;
+  gap: 2px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.linktext{
+  color: var(--background);
+  background-color: var(--i75);
+  font-family: "Geist Mono", monospace; 
+  text-transform: uppercase;
+  border-radius: 2px;
+  height: 24px;
+  padding: 0 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.linkarrow{
+  transition: all 0.1s cubic-bezier(0.4, 0.5, 0.4, 1.2);
+  display: inline-block;
+  background-color: var(--i60);
+  border-radius: 2px;
+  padding: 4px 0.5rem;
+  padding-bottom: 5px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.biocon:hover > .link > .linkarrow {
+  background-color: #a647ff;
+}
+.link:hover > .linkarrow{
+  /* animation: flicker 0.5s 2; */
+  background-color: #8011ff !important;
+}
+
+/* .link::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: -10px;
+  width: 4px;
+  height: 96%;
+  border: 1px solid black;
+  border-right: none;
+  opacity: 1;
+  border-top-left-radius: 1px;
+  border-bottom-left-radius: 1px;
+  transition: all 0.15s cubic-bezier(0.4, 0.5, 0.4, 1.2);
+}
+
+.link::before {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  right: -10px;
+  width: 4px;
+  height: 96%;
+  border: 1px solid black;
+  border-left: none;
+  opacity: 1;
+  border-top-right-radius: 1px;
+  border-bottom-right-radius: 1px;
+  transition: all 0.15s cubic-bezier(0.4, 0.5, 0.4, 1.2);
+}
+.link:hover::after {
+  opacity: 1;
+  left: -12px;
+}
+.link:hover::before {
+  opacity: 1;
+  right: -12px;
+}
+.link:hover::before {
+  animation: flicker 0.4s 2;
+}
+.link:hover::after {
+  animation: flicker 0.5s 2;
+} */
+
+@keyframes flicker {
+  0% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 0.1;
+  }
+  50% {
+    opacity: 1;
+  }
+  60% {
+    opacity: 0.8;
+  }
+  70% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.2;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.btn {
+  height: 40px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--dark);
+  padding: 0 1.5rem;
+  padding-bottom: 2px;
+  width: max-content;
+  color: white;
+}
+.btn:hover {
+  background-color: rgb(51, 51, 51);
+}
+.btncon {
+  padding-top: 0rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+.grid2x {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 0rem;
+  align-items: flex-start;
+}
+.gridtitle {
+  font-size: 18px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+.circle {
+  width: 10px;
+  height: 10px;
+  border-radius: 10px;
+  background-color: var(--dark);
+  display: inline-block;
+  margin-right: 8px;
+  transform: translateY(1px);
+}
+.banner {
+  font-weight: 400;
+  /* font-family: 'Fragment Mono', monospace;
+text-transform: uppercase; */
+  text-transform: uppercase;
+  color: rgb(136, 136, 136);
+  font-size: 15px;
+}
+
+.bloggrid {
+  padding-top: 3rem;
+}
+.researchblock {
+  /* border-bottom: 1px solid rgba(0, 0, 0, 0.1); */
+  padding-bottom: 4rem;
+}
+.researchblock:hover > .rbody > .linkx {
+  color: var(--link);
+}
+.researchimg {
+  width: 100%;
+  height: 22rem;
+  background-color: aliceblue;
+  background-image: url("../assets/clinical.png");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.rbody {
+  background-color: rgb(233, 249, 255);
+  padding: 1.5rem;
+}
+.research {
+  font-size: 24px;
+  font-weight: 550;
+  padding-bottom: 2rem;
+}
+
+.project {
+  margin-bottom: 3rem;
+}
+
+.proimage {
+  width: 100%;
+  height: 22rem;
+  overflow: hidden;
+  position: relative;
+  background-color: rgb(248, 248, 248);
+  border-top-right-radius: 2px;
+  border-top-left-radius: 2px;
+}
+
+.projectcon {
+  padding-bottom: 4rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.probody {
+  padding: 1.5rem;
+  background-color: rgb(240, 240, 240);
+}
+
+.tagcon {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.tag {
+  font-size: 13px;
+  text-transform: uppercase;
+  margin-right: 8px;
+  /* border: 1px solid rgb(218, 218, 218); */
+  background-color: white;
+  padding: 2px 6px;
+  padding-bottom: 3px;
+  border-radius: 3px;
+  color: rgb(14, 112, 240);
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+.protitle {
+  font-size: 22px;
+  font-weight: 600;
+  padding-bottom: 0.75rem;
+  line-height: 135%;
+  text-transform: capitalize;
+}
+.linkx {
+  border-top: 1px solid rgb(0, 0, 0, 0.075);
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 1.25rem;
+  /* font-family: "Fragment Mono", monospace; */
+  font-size: 15px;
+}
+.desc {
+  padding-bottom: 1.5rem;
+}
+.arrowx {
+  display: inline-block;
+  transform: translateY(0.1rem);
+}
+.project:hover > .probody {
+  background-color: rgb(235, 235, 235);
+}
+.project:hover > .probody > .linkx {
+  color: var(--blue);
+}
+
+/* ///////////////////////////////////////////////////////// */
+/* ///////////////////////////////////////////////////////// */
+/* ///////////////////////////////////////////////////////// */
+
+@media (max-width: 800px) {
+  .page {
+    padding-bottom: 80px;
+  }
+
+  .section {
+    padding: 0rem 4.5%;
+    padding-bottom: 2rem;
+  }
+  .herosec {
+    padding-top: 60px;
+  }
+  .profileblock {
+    padding-top: 0;
+  }
+  .procon{
+    padding: 12px 0;
+  }
+  .profileimage {
+    min-width: 72px;
+    width: 72px;
+    height: 72px;
+  }
+  .title {
+    font-size: 48px;
+  }
+  .pro {
+    font-size: 14px;
+  }
+  .wb{
+    width: 16px;
+    padding: 3px 4px;
+    padding-bottom: 4px;
+  }
+  .date{
+    justify-content: flex-start;
+    padding: 1.75rem 12px;
+
+  }
+.resume{
+  padding-bottom: 1px;
+}
+  .resumeblock{
+    justify-content: flex-start;
+    padding: 1.75rem 12px;
+  }
+  .bio {
+    font-size: 17px;
+  }
+  .biocon {
+    padding: 1.25rem 12px;
+    padding-bottom: 1.5rem;
+    border-left: none;
+    border-top: 1px dashed rgb(0, 0, 0, 0.12);
+  }
+  .link {
+    font-size: 13px;
+  }
+  .linktext{
+    padding-bottom: 1px;
+  }
+  .arrow {
+    transform: scale(0.9);
+  }
+  .btn {
+    padding-bottom: 3px;
+  }
+  .btnx {
+    padding-top: 0.5rem;
+  }
+  .btncon {
+    padding-top: 1.5rem;
+  }
+  .bloggrid {
+    padding-top: 2.5rem;
+  }
+  .grid2x {
+    grid-template-columns: 1fr;
+  }
+  .mnogap {
+    gap: 0;
+  }
+  .gridtitle {
+    padding-bottom: 0.5rem;
+  }
+  .text {
+    font-size: 15px;
+  }
+  .researchblock {
+    padding-bottom: 2rem;
+  }
+  .researchimg {
+    height: 55vw;
+    max-height: 16rem;
+  }
+  .rbody {
+    padding: 1.25rem;
+  }
+  .research {
+    font-size: 21px;
+  }
+  .projectcon {
+    padding-bottom: 3rem;
+  }
+  .proimage {
+    height: 56vw;
+    max-height: 17rem;
+  }
+  .probody {
+    padding: 1.25rem;
+  }
+  .linkx {
+    padding-top: 1rem;
+  }
+}

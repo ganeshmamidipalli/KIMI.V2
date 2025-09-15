@@ -1,0 +1,130 @@
+{
+  "sourcing_workflows": [
+    {
+      "title": "Vendor Identification Process",
+      "content": "The vendor identification process involves: 1) Define requirements and specifications clearly, 2) Research potential suppliers through industry databases, trade associations, and online platforms, 3) Verify vendor credentials, certifications, and compliance status, 4) Check financial stability and references, 5) Evaluate geographic proximity and delivery capabilities, 6) Assess technology capabilities and innovation track record.",
+      "category": "vendor_management",
+      "tags": ["vendor_selection", "supplier_research", "qualification"]
+    },
+    {
+      "title": "RFQ Creation Best Practices",
+      "content": "Effective RFQ creation includes: 1) Clear project description and scope, 2) Detailed technical specifications and requirements, 3) Delivery timeline and milestones, 4) Quality standards and acceptance criteria, 5) Pricing structure and payment terms, 6) Evaluation criteria and scoring methodology, 7) Submission deadline and response format, 8) Contact information and clarification process.",
+      "category": "rfq_management",
+      "tags": ["rfq", "request_for_quote", "procurement_documents"]
+    },
+    {
+      "title": "Quote Evaluation Framework",
+      "content": "Quote evaluation should consider: 1) Price competitiveness and total cost of ownership, 2) Technical compliance with specifications, 3) Quality certifications and standards, 4) Delivery timeline and reliability, 5) Vendor experience and track record, 6) Risk assessment and mitigation, 7) Support and maintenance capabilities, 8) Scalability and future needs.",
+      "category": "quote_analysis",
+      "tags": ["quote_evaluation", "vendor_comparison", "decision_making"]
+    },
+    {
+      "title": "Approval Workflow Matrix",
+      "content": "Approval requirements based on value: Under $5k - Department head approval, $5k-$25k - Manager and Finance approval, $25k-$100k - Director and Finance approval, $100k-$250k - VP and Finance approval, $250k-$500k - EVP, Finance, and Contracts approval, Over $500k - President approval required. Special approvals needed for: Sole source procurements, Emergency purchases, International vendors, New vendor relationships.",
+      "category": "approval_workflows",
+      "tags": ["approvals", "authorization", "compliance", "governance"]
+    }
+  ],
+  "vendor_categories": [
+    {
+      "category": "IT Security Software",
+      "vendors": [
+        {
+          "name": "CrowdStrike",
+          "specialties": ["Endpoint Detection and Response", "Threat Intelligence", "Cloud Security"],
+          "tier": "Enterprise",
+          "typical_pricing": "$50-200 per endpoint/year"
+        },
+        {
+          "name": "Palo Alto Networks",
+          "specialties": ["Next-Generation Firewalls", "Cloud Security", "Network Security"],
+          "tier": "Enterprise",
+          "typical_pricing": "$10,000-100,000+ per deployment"
+        },
+        {
+          "name": "Microsoft Defender",
+          "specialties": ["Endpoint Protection", "Office 365 Security", "Identity Protection"],
+          "tier": "Mid-Market to Enterprise",
+          "typical_pricing": "$3-12 per user/month"
+        },
+        {
+          "name": "SentinelOne",
+          "specialties": ["AI-Powered EDR", "Autonomous Response", "Threat Hunting"],
+          "tier": "Mid-Market to Enterprise",
+          "typical_pricing": "$40-150 per endpoint/year"
+        }
+      ]
+    },
+    {
+      "category": "Cloud Infrastructure",
+      "vendors": [
+        {
+          "name": "Amazon Web Services (AWS)",
+          "specialties": ["Cloud Computing", "Storage", "Database Services"],
+          "tier": "All Sizes",
+          "typical_pricing": "Pay-as-you-go, varies by service"
+        },
+        {
+          "name": "Microsoft Azure",
+          "specialties": ["Cloud Platform", "AI Services", "Enterprise Integration"],
+          "tier": "All Sizes",
+          "typical_pricing": "Pay-as-you-go, varies by service"
+        },
+        {
+          "name": "Google Cloud Platform",
+          "specialties": ["Data Analytics", "Machine Learning", "Kubernetes"],
+          "tier": "All Sizes",
+          "typical_pricing": "Pay-as-you-go, varies by service"
+        }
+      ]
+    }
+  ],
+  "procurement_templates": [
+    {
+      "name": "RFQ Template - Software",
+      "content": "REQUEST FOR QUOTE - SOFTWARE PROCUREMENT\n\nProject: [Project Name]\nDepartment: [Department]\nDate: [Date]\n\n1. PROJECT OVERVIEW\n[Detailed description of project requirements]\n\n2. TECHNICAL SPECIFICATIONS\n- Functional requirements\n- Performance requirements\n- Integration requirements\n- Security requirements\n\n3. DELIVERY REQUIREMENTS\n- Timeline: [Delivery Date]\n- Implementation support required\n- Training requirements\n\n4. EVALUATION CRITERIA\n- Technical compliance (40%)\n- Price competitiveness (30%)\n- Vendor experience (20%)\n- Support capabilities (10%)\n\n5. SUBMISSION REQUIREMENTS\n- Proposal format\n- Deadline: [Date]\n- Contact: [Contact Information]",
+      "category": "templates",
+      "tags": ["rfq_template", "software_procurement"]
+    },
+    {
+      "name": "Vendor Evaluation Scorecard",
+      "content": "VENDOR EVALUATION SCORECARD\n\nVendor: [Vendor Name]\nProduct/Service: [Product Name]\nDate: [Evaluation Date]\n\nEVALUATION CRITERIA (1-5 Scale):\n\nTechnical Capabilities:\n- Meets specifications: ___/5\n- Innovation/Technology: ___/5\n- Scalability: ___/5\n\nBusiness Factors:\n- Price competitiveness: ___/5\n- Financial stability: ___/5\n- References: ___/5\n\nService & Support:\n- Implementation support: ___/5\n- Training availability: ___/5\n- Ongoing support: ___/5\n\nRisk Assessment:\n- Security compliance: ___/5\n- Data protection: ___/5\n- Business continuity: ___/5\n\nTOTAL SCORE: ___/50\nRECOMMENDATION: [Accept/Reject/Conditional]",
+      "category": "templates",
+      "tags": ["evaluation", "scorecard", "vendor_assessment"]
+    }
+  ],
+  "compliance_requirements": [
+    {
+      "regulation": "SOX Compliance",
+      "requirements": "All procurements over $10k require documented approval chain, vendor financial verification, and audit trail maintenance.",
+      "applicable_threshold": "$10,000"
+    },
+    {
+      "regulation": "GDPR Data Processing",
+      "requirements": "Vendors processing EU personal data must provide Data Processing Agreements, demonstrate GDPR compliance, and undergo security assessments.",
+      "applicable_threshold": "Any amount"
+    },
+    {
+      "regulation": "ITAR Export Controls",
+      "requirements": "Defense-related procurements require ITAR compliance verification, export license checks, and restricted vendor screening.",
+      "applicable_threshold": "Defense contracts"
+    }
+  ],
+  "best_practices": [
+    {
+      "practice": "Supplier Diversity",
+      "description": "Maintain a diverse supplier base including minority-owned, women-owned, and small business enterprises. Target 20% of procurement spend with diverse suppliers.",
+      "category": "governance"
+    },
+    {
+      "practice": "Total Cost of Ownership",
+      "description": "Evaluate proposals based on total cost of ownership including acquisition, implementation, maintenance, and disposal costs over the product lifecycle.",
+      "category": "evaluation"
+    },
+    {
+      "practice": "Risk Management",
+      "description": "Assess vendor risks including financial stability, geographic concentration, single points of failure, and cybersecurity posture before contract award.",
+      "category": "risk_management"
+    }
+  ]
+}

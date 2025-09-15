@@ -1,0 +1,155 @@
+/* Gemini Header Styles */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: 3.5rem;
+  background: rgba(249, 250, 251, 0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--km-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1rem;
+}
+
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.rightSection {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.centerSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.menuButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: none;
+  background: transparent;
+  border-radius: 0.5rem;
+  color: var(--km-ink);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.menuButton:hover {
+  background: var(--km-hover);
+}
+
+.newChatButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--km-primary);
+  color: white;
+  border: none;
+  border-radius: 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.newChatButton:hover {
+  background: var(--km-primary-hover);
+  transform: translateY(-1px);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logoIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  color: var(--km-primary);
+}
+
+.logoText {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--km-ink);
+  letter-spacing: -0.025em;
+}
+
+.settingsButton,
+.userButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: none;
+  background: transparent;
+  border-radius: 50%;
+  color: var(--km-ink);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.settingsButton:hover,
+.userButton:hover {
+  background: var(--km-hover);
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: dark) {
+  .header {
+    background: rgba(15, 23, 42, 0.8);
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .header {
+    padding: 0 0.75rem;
+  }
+  
+  .logoText {
+    display: none;
+  }
+  
+  .centerSection {
+    justify-content: flex-start;
+    flex: none;
+  }
+}
+
+/* Focus styles for accessibility */
+.menuButton:focus-visible,
+.newChatButton:focus-visible,
+.settingsButton:focus-visible,
+.userButton:focus-visible {
+  outline: 2px solid var(--km-primary);
+  outline-offset: 2px;
+}
+
+/* Animation */
+@keyframes headerSlideIn {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(0); }
+}
+
+.header {
+  animation: headerSlideIn 0.3s ease;
+}

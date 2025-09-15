@@ -1,0 +1,508 @@
+{
+  "personal_info": {
+    "name": "Ganesh Hemanth Mamidipalli",
+    "firstname": "Ganeshhemanth",
+    "lastname": "Mamidipalli",
+    "title": "AI Researcher & Data Scientist",
+    "current_position": "Graduate Research Assistant, National Institute for Aviation Research (NIAR)",
+    "location": "Wichita, Kansas, USA",
+    "email": "mganeshhemanth@gmail.com",
+    "phone": "+1-316-210-1890",
+    "linkedin": "https://www.linkedin.com/in/ganesh-mamidipalli-951a95102",
+    "github": "https://github.com/ganesh-hemanth",
+    "portfolio": "https://ganeshmamidipalli.com"
+  },
+  "professional_summary": {
+    "bio_default": "Ganesh Hemanth is an AI researcher focused on generative AI, parameter-efficient fine-tuning and secure agentic systems. With 5+ years of industry experience, he is pursuing an M.S. in Data Science at Wichita State University while advancing predictive-maintenance AI at NIAR. His career arc—from Data Analyst to Data Scientist to Researcher—spans agriculture, aviation, finance and e-commerce.",
+    "career_progression": "Data Analyst → Data Scientist → AI Researcher",
+    "years_experience": 5,
+    "elevator_pitch": "I design scalable, business-ready AI—from demand-forecast dashboards to quantized multilingual LLMs—and excel at translating cutting-edge research into pragmatic solutions."
+  },
+  "bios": {
+    "AI Engineer": {
+      "HR": "I'm an AI Engineer with a strong foundation in Python and AWS who can deploy large-language-model services that are reliable and cost-efficient. At {company}, I'd bring three years of production MLOps experience and a STEM-OPT work authorization that lets me contribute right away while we pursue long-term sponsorship.",
+      "Manager": "I build end-to-end Gen-AI products—from dataset curation to GPU-efficient LoRA fine-tuning to monitoring. At WayCool I cut inference cost 42 % by quantizing our multilingual chatbot. I'd love to replicate that engineering-plus-ROI mindset for {company} in the {industry} space.",
+      "Technical": "Toolchain: PyTorch Lightning, Triton Inference, Terraform, LangChain. Recently shipped a Rust-based embedding service that handles 10 k QPS with P99 < 150 ms."
+    },
+    "Data Scientist": {
+      "HR": "With five years turning raw data into revenue, I translate complex models into clear business wins. I'm finishing my M.S. in Data Science (GPA 3.8) and can start full-time in Dec 2025 with up to 36 months of STEM-OPT.",
+      "Manager": "I've boosted forecast accuracy 18 % and cut defect false-alarms 35 %. I partner with domain experts to ensure models answer questions the business actually asks—exactly what {company} needs for data-driven growth.",
+      "Technical": "Hands-on with LightGBM, CatBoost, RAPIDS, Optuna; feature stores on Snowflake + Airflow; production models via MLflow/Docker/Argo."
+    },
+    "Data Analyst": {
+      "HR": "I began my career as a Data Analyst, crafting dashboards leadership could act on the same day. My storytelling turns numbers into narratives any team can trust.",
+      "Manager": "I shipped Power BI boards that flagged supply-chain risks 30 days sooner, saving $1.2 M.",
+      "Technical": "SQL window functions, CTEs, tuning; DAX; pandas/Plotly deep dives—comfortable hunting anomalies in billions of rows."
+    },
+    "Business Analyst": {
+      "HR": "I bridge business questions and analytical answers—comfortable with stakeholders, agile ceremonies and translating requirements into KPIs.",
+      "Manager": "I quantify opportunity size, map data gaps and outline measurement plans that de-risk new products. At {company}, I can scope analytics use-cases that pay back inside two quarters.",
+      "Technical": "Value-stream mapping, A/B-test design (power analysis, CUPED) and causal-impact models—always tying dashboards to financial metrics."
+    }
+  },
+  "job_preferences": {
+    "work_mode": [
+      "On-site",
+      "Hybrid",
+      "Remote"
+    ],
+    "relocation": "Open to any location (U.S. or international)",
+    "visa_status": "F-1 STEM-OPT valid to Dec 2028; seeking H-1B or Green-Card sponsorship",
+    "earliest_start": "2025-12-15",
+    "desired_titles": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Data Scientist (AI)",
+      "AI Security Researcher",
+      "Senior Data Analyst / Analytics Engineer"
+    ]
+  },
+  "education": {
+    "current": {
+      "degree": "Master of Science in Data Science",
+      "institution": "Wichita State University",
+      "status": "In Progress",
+      "expected_graduation": "2025-12",
+      "gpa": "3.8/4.0",
+      "relevant_coursework": [
+        "Advanced Machine Learning",
+        "Deep Learning",
+        "Statistical Analysis",
+        "Big Data Analytics",
+        "Natural Language Processing"
+      ],
+      "thesis_topic": "Parameter-Efficient Fine-Tuning of Large Language Models for Domain-Specific Applications"
+    },
+    "undergraduate": {
+      "degree": "Bachelor of Technology in Electronics & Communication Engineering",
+      "institution": "Lovely Professional University",
+      "graduation_year": "2019",
+      "relevant_projects": [
+        "Predictive Analytics Dashboard",
+        "E-commerce Recommendation System"
+      ]
+    },
+    "certifications": [
+      {
+        "name": "AWS Certified Machine Learning - Specialty",
+        "issuer": "Amazon Web Services",
+        "year": "2023"
+      },
+      {
+        "name": "TensorFlow Developer Certificate",
+        "issuer": "Google",
+        "year": "2022"
+      },
+      {
+        "name": "Deep Learning Specialization",
+        "issuer": "Coursera / Andrew Ng",
+        "year": "2021"
+      }
+    ]
+  },
+  "work_experience": [
+    {
+      "position": "Graduate Research Assistant",
+      "company": "National Institute for Aviation Research (NIAR)",
+      "duration": "2025-02 - Present",
+      "location": "Wichita, KS",
+      "responsibilities": [
+        "Develop AI models for aviation safety and predictive maintenance",
+        "Lead LLM attack-simulation program for aerospace clients",
+        "Publish research on AI applications in aviation",
+        "Mentor undergraduate ML interns"
+      ],
+      "achievements": [
+        "Reduced aircraft downtime 15 % via predictive-maintenance model",
+        "Co-authored three peer-reviewed papers; co-PI on $200 k NSF grant"
+      ],
+      "technologies_used": [
+        "Python",
+        "TensorFlow",
+        "Apache Spark",
+        "AWS",
+        "Docker"
+      ]
+    },
+    {
+      "position": "Senior Data Scientist",
+      "company": "WayCool Foods",
+      "duration": "2023-07 - 2023-12",
+      "location": "Chennai, India",
+      "responsibilities": [
+        "Built computer-vision pipelines for quality inspection",
+        "Designed ML telemetry stack (>10 TB/day) for predictive maintenance"
+      ],
+      "achievements": [
+        "95 % accuracy in component recognition; inspection time - 40 %",
+        "Failure-prediction model flagged issues 72 h in advance (88 % recall)"
+      ],
+      "technologies_used": [
+        "Python",
+        "PyTorch",
+        "FAISS",
+        "Kubernetes",
+        "MLflow"
+      ]
+    },
+    {
+      "position": "Data Scientist",
+      "company": "Sagacious IP",
+      "duration": "2021 - 2023",
+      "location": "Remote",
+      "responsibilities": [
+        "Develop NLP pipelines for large-scale patent analytics",
+        "Automate client reporting"
+      ],
+      "achievements": [
+        "Patent-classification accuracy +25 % using transformers",
+        "Manual analysis time - 70 %"
+      ],
+      "technologies_used": [
+        "scikit-learn",
+        "Hugging Face",
+        "PostgreSQL",
+        "Tableau"
+      ]
+    },
+    {
+      "position": "Data Analyst",
+      "company": "WayCool Foods",
+      "duration": "2019 - 2021",
+      "location": "Chennai, India",
+      "achievements": [
+        "$500 k annual cost savings identified",
+        "85 % accurate demand-forecast model"
+      ],
+      "technologies_used": [
+        "Python",
+        "R",
+        "SQL",
+        "Power BI"
+      ]
+    }
+  ],
+  "technical_skills": {
+    "programming_languages": [
+      "Python",
+      "R",
+      "SQL"
+    ],
+    "ml_frameworks": [
+      "TensorFlow",
+      "PyTorch",
+      "scikit-learn",
+      "Hugging Face",
+      "LangChain"
+    ],
+    "cloud_platforms": [
+      "AWS",
+      "Google Cloud Platform",
+      "Azure"
+    ],
+    "databases": [
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "Elasticsearch"
+    ],
+    "tools": [
+      "Git",
+      "Docker",
+      "Kubernetes",
+      "Apache Spark",
+      "Airflow",
+      "MLflow"
+    ],
+    "visualization": [
+      "Tableau",
+      "Power BI",
+      "Matplotlib",
+      "Plotly",
+      "Streamlit"
+    ],
+    "specializations": [
+      "Predictive Modeling",
+      "NLP",
+      "Computer Vision",
+      "Statistical Analysis",
+      "A/B Testing",
+      "MLOps"
+    ],
+    "emerging_tech": [
+      "Generative AI",
+      "Fine-Tuning",
+      "RAG",
+      "Agentic AI",
+      "AI Security"
+    ]
+  },
+  "research_interests": [
+    "Generative AI",
+    "Parameter-Efficient Fine-Tuning",
+    "Computer Vision",
+    "AI Safety & Alignment",
+    "Domain-Specific Language Models",
+    "Predictive Maintenance"
+  ],
+  "domain_knowledge": [
+    "Healthcare",
+    "Finance",
+    "Agriculture",
+    "E-commerce",
+    "Aviation"
+  ],
+  "research": [
+    {
+      "title": "Decision Support from Financial Disclosures with Domain-Tuned LLMs",
+      "description": "Extends Kraus (2017) by fine-tuning embeddings on 10-K/10-Q filings.",
+      "venue": "ACL Industry Track (Target 2026)",
+      "status": "Work in Progress",
+      "link": "https://example.com/finance-llm"
+    },
+    {
+      "title": "Financial Decision Support with Deep Neural Networks & Transfer Learning",
+      "description": "CNN-LSTM hybrids plus transfer-learned textual embeddings to forecast abnormal returns.",
+      "venue": "Working Paper",
+      "status": "Work in Progress",
+      "link": "https://github.com/ganesh-hemanth/financial-decision-dl"
+    },
+    {
+      "title": "Supply-Chain Risk Scoring with Graph Neural Networks",
+      "description": "Dynamic graph approach to predict supplier disruption risk and optimise safety-stock levels.",
+      "venue": "Pre-print Q4 2025",
+      "status": "In Preparation",
+      "link": "https://example.com/gnn-supply-chain"
+    }
+  ],
+  "projects": [
+    {
+      "title": "ModelGarden: LLM Experiment Tracker",
+      "description": "Streamlit dashboard for tracking fine-tuning runs.",
+      "technologies": [
+        "Python",
+        "Streamlit",
+        "MongoDB",
+        "Docker"
+      ],
+      "impact": "Used by 500+ researchers",
+      "link": "https://example.com/modelgarden",
+      "github": "https://github.com/ganesh-hemanth/modelgarden"
+    },
+    {
+      "title": "PromptStudio: Prompt Testing Sandbox",
+      "description": "Rapid design and evaluation of prompt strategies.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "React",
+        "OpenAI API"
+      ],
+      "impact": "Prompt-engineering time - 60 %",
+      "link": "https://example.com/promptstudio",
+      "github": "https://github.com/ganesh-hemanth/promptstudio"
+    },
+    {
+      "title": "DataTuner: Smart Dataset Curation",
+      "description": "Weak-supervision and active-learning toolkit.",
+      "technologies": [
+        "Python",
+        "scikit-learn",
+        "PostgreSQL",
+        "Celery"
+      ],
+      "impact": "Dataset quality +40 %",
+      "link": "https://example.com/datatuner",
+      "github": "https://github.com/ganesh-hemanth/datatuner"
+    },
+    {
+      "title": "WSDM Cup 2025 - Multilingual Chatbot Arena",
+      "description": "Fine-tuned Gamma-2B & DeepSeek with QLoRA; 68-70 % accuracy predicting preferred responses.",
+      "technologies": [
+        "Python",
+        "Transformers",
+        "DeepSeek",
+        "FAISS",
+        "QLoRA"
+      ],
+      "impact": "Top academic score; fully reproducible pipeline.",
+      "link": "https://github.com/ganeshmamidipalli/WSDM",
+      "github": "https://github.com/ganeshmamidipalli/WSDM"
+    },
+    {
+      "title": "NGAFID Aviation Maintenance Time-Series Dataset",
+      "description": "Aligned 31 177 h of flight data to 2 111 maintenance events across 36 issue types.",
+      "technologies": [
+        "Python",
+        "Apache Spark",
+        "MLflow"
+      ],
+      "impact": "First large-scale GA part-failure dataset; collaboration with IIT Madras.",
+      "link": "https://github.com/ganeshmamidipalli/Data-Science",
+      "github": "https://github.com/ganeshmamidipalli/Data-Science"
+    },
+    {
+      "title": "Texas Economic Visualization Platform",
+      "description": "Dashboards for Texas government tracking employment, GDP, housing and tax receipts across 254 counties.",
+      "technologies": [
+        "Power BI",
+        "Snowflake",
+        "AWS Lambda",
+        "QuickSight"
+      ],
+      "impact": "Supports policy decisions for $4 B budget; adopted by 10+ state agencies.",
+      "link": "https://example.com/texas-visualization",
+      "github": "https://github.com/ganesh-hemanth/texas-visualization"
+    },
+    {
+      "title": "NIAR Porosity Classifier for IN718 & IN625",
+      "description": "CNN pipeline that crops bead cross-sections and classifies pore morphology to automate ASTM-level porosity inspection.",
+      "technologies": [
+        "Python",
+        "OpenCV",
+        "PyTorch",
+        "Canny Edge"
+      ],
+      "impact": "93 % accuracy; lab turnaround - 50 %.",
+      "link": "https://example.com/niar-porosity-cv",
+      "github": "https://github.com/ganeshmamidipalli/niar-porosity-cv"
+    },
+    {
+      "title": "WayCool Bump-Defect Detector",
+      "description": "YOLOv5 model trained on 40 k annotated produce-surface images to detect 'bump' anomalies driving spoilage.",
+      "technologies": [
+        "Python",
+        "YOLOv5",
+        "Albumentations",
+        "TensorRT"
+      ],
+      "impact": "97 % mAP; manual QA time - 45 %.",
+      "link": "https://example.com/waycool-bump-detector",
+      "github": "https://github.com/ganesh-hemanth/waycool-bump-detector"
+    },
+    {
+      "title": "Real-Time Retail Inventory Optimization Dashboard",
+      "description": "Streaming analytics platform combining POS feeds with seasonality models to recommend hourly replenishment quantities.",
+      "technologies": [
+        "AWS Kinesis",
+        "Apache Flink",
+        "Power BI",
+        "Facebook Prophet"
+      ],
+      "impact": "Out-of-stock incidents - 22 %; holding cost - 15 %.",
+      "link": "https://example.com/retail-inventory-rt",
+      "github": "https://github.com/ganesh-hemanth/rt-inventory-opt"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Build Your Data Science Portfolio Website in an Hour Using ChatGPT",
+      "date": "2024-11-20",
+      "link": "https://medium.com/@mganeshhemanth/build-your-data-science-portfolio-website-in-an-hour-using-chatgpt-98f1bb5ad65c"
+    },
+    {
+      "title": "Power of Generative AI and Transformer Models",
+      "date": "2024-07-18",
+      "link": "https://medium.com/@mganeshhemanth/power-of-generative-ai-and-transformer-models-5dcacc4ade14"
+    },
+    {
+      "title": "Fusion of Data Science and Real-World Insights",
+      "date": "2024-03-16",
+      "link": "https://medium.com/@mganeshhemanth/ganeshhemanth-mamidipallis-fusion-of-data-science-and-real-world-insights-c46d853b72be"
+    },
+    {
+      "title": "Roadmap for Transitioning to Data Science from Other Domains",
+      "date": "2023-07-08",
+      "link": "https://medium.com/@mganeshhemanth/roadmap-for-transitioning-to-data-science-from-other-domains-4d39e870d37e"
+    }
+  ],
+  "achievements": [
+    "Top academic score (70 %) in WSDM Cup 2025",
+    "Reduced aircraft downtime 15 % at NIAR",
+    "Best Paper Award - Regional AI Conference 2023",
+    "Open-source contributions > 1 000 GitHub stars",
+    "Mentored 15+ students and junior researchers"
+  ],
+  "leadership_experience": [
+    {
+      "role": "President",
+      "organization": "AI Student Society - Wichita State University",
+      "duration": "2023 - Present",
+      "achievements": [
+        "Organised five tech workshops",
+        "Membership +200 %"
+      ]
+    },
+    {
+      "role": "Mentor",
+      "organization": "Google Summer of Code",
+      "duration": "2022 - 2023",
+      "achievements": [
+        "Mentored three students; 100 % project completion"
+      ]
+    }
+  ],
+  "interview_preparation": {
+    "common_questions": {
+      "tell_me_about_yourself": "I'm an AI researcher with 5+ years of experience, currently finishing my M.S. in Data Science at Wichita State. I've progressed from data analyst to data scientist to researcher, working in agriculture, aviation and finance. My passion is turning frontier AI into real-world impact.",
+      "why_interested_in_this_role": "The role aligns with my track record in {specific_domain} and my current research in {relevant_area}. I'm excited to apply {tech_or_method} to {company_problem}.",
+      "greatest_strength": "Bridging deep technical work with business value—translating research into production.",
+      "greatest_weakness": "I sometimes over-polish technical details; I mitigate this with milestone check-ins."
+    },
+    "technical_topics": [
+      "Machine-learning fundamentals and advanced techniques",
+      "Transformer architectures and PEFT",
+      "NLP and RAG agents",
+      "Computer-vision pipelines",
+      "MLOps and deployment",
+      "Statistical hypothesis testing",
+      "Distributed computing with Spark",
+      "AI ethics and safety"
+    ],
+    "project_deep_dives": [
+      "End-to-end ML pipeline design",
+      "Hyper-parameter tuning strategies",
+      "Feature-engineering best practices",
+      "Model evaluation and interpretability",
+      "Production monitoring and rollback"
+    ]
+  },
+  "soft_skills": [
+    "Analytical thinking",
+    "Clear communication",
+    "Team leadership",
+    "Adaptability",
+    "Project management",
+    "Mentoring"
+  ],
+  "interests": [
+    "Open-source AI",
+    "AI safety research",
+    "Technical blogging and teaching",
+    "Attending AI conferences",
+    "Reading the latest AI papers"
+  ],
+  "resumes": {
+    "AIResearcher": "/resumes/AIResearcher.pdf",
+    "DataScientist": "/resumes/DataScientist.pdf",
+    "BusinessAnalyst": "/resumes/BusinessAnalyst.pdf",
+    "MLEngineer": "/resumes/MLEngineer.pdf",
+    "Full": "/mnt/data/Ganeshhemanth_Resume_Oct28.pdf"
+  },
+  "references": [
+    {
+      "name": "Dr. Sarah Johnson",
+      "position": "Research Director, NIAR",
+      "email": "sarah.johnson@example.com",
+      "phone": "+1-316-555-0123",
+      "relationship": "Current Supervisor"
+    },
+    {
+      "name": "Michael Chen",
+      "position": "Senior Data Scientist, Sagacious IP",
+      "email": "michael.chen@example.com",
+      "phone": "+1-555-0456",
+      "relationship": "Former Manager"
+    }
+  ]
+}
